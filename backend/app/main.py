@@ -7,6 +7,8 @@ Entry point for the backend API server.
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
+import utils.transport
+import utils.session
 app = FastAPI(
     title="MedFlow Guardian API",
     description="Backend API for the MedFlow Guardian healthcare platform.",
